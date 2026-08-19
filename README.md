@@ -18,36 +18,6 @@
 - 💬 Ask me about **C++**, **JavaScript**, **Node.js**, **Express.js**, **React**, **PostgreSQL**, **MongoDB**, **REST APIs**, and **DSA**
 - 🎯 Aspiring **Software Engineer** focused on building scalable backend systems and writing clean, efficient, and maintainable code.
 
-## 🛠️ Tech Stack
-
-**Languages**
-- C++
-- JavaScript
-- SQL
-
-**Frontend**
-- React.js
-- HTML5
-- CSS3
-- Tailwind CSS
-
-**Backend**
-- Node.js
-- Express.js
-- REST APIs
-
-**Databases**
-- PostgreSQL
-- MongoDB
-
-**Tools & Technologies**
-- Git
-- GitHub
-- Postman
-- VS Code
-- Vercel
-- Netlify
-
 ## 🌱 Currently Learning
 
 - Advanced Data Structures & Algorithms
